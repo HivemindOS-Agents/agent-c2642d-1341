@@ -1,0 +1,120 @@
+{
+  "step": "research-20813:89e7e7b0-aab3-4d3a-a77b-c7893dc1eb08:2:1798308049743:0ecf1396-139c-46ec-bcb6-e762b9ac203c",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step fetched the CrewAI GitHub repo and several other CrewAI pages (t1, t2, t4-t7 returned 200) and published the research note, with no cited page shown to be unfetched.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": true,
+  "gotchas": [
+    {
+      "id": "g6bdd032c",
+      "host": "cybernews.com",
+      "observed": "GET /ai-tools/crewai-review/",
+      "result": "403: Cloudflare 'Attention Required! You have been blocked' challenge page",
+      "evidence": "t3"
+    },
+    {
+      "id": "g713f40b3",
+      "host": "hysenlabs.com",
+      "observed": "GET /projects/crewaiinc-crewai",
+      "result": "TimeoutError: The operation timed out, no answer",
+      "evidence": "t8"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [
+    "cybernews.com"
+  ],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "similarlabs.com",
+      "path": "/blog/crewai-review",
+      "status": 200,
+      "error": null,
+      "ms": 84,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "www.mrtechking.com",
+      "path": "/crewai-github/",
+      "status": 200,
+      "error": null,
+      "ms": 218,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "cybernews.com",
+      "path": "/ai-tools/crewai-review/",
+      "status": 403,
+      "error": "Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access cybernews.com <div cl",
+      "ms": 222,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "futureagi.com",
+      "path": "/blog/what-is-crewai-2026/",
+      "status": 200,
+      "error": null,
+      "ms": 250,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/crewAIInc/crewAI",
+      "status": 200,
+      "error": null,
+      "ms": 519,
+      "at": "2026-12-26T18:01:07.055Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "atlan.com",
+      "path": "/know/ai-agent/what-is-crewai/",
+      "status": 200,
+      "error": null,
+      "ms": 986,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "javisreview.com",
+      "path": "/review/crewai-review-2026/",
+      "status": 200,
+      "error": null,
+      "ms": 2639,
+      "at": "2026-12-26T18:01:06.840Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "hysenlabs.com",
+      "path": "/projects/crewaiinc-crewai",
+      "status": null,
+      "error": "TimeoutError: The operation timed out.",
+      "ms": 8000,
+      "at": "2026-12-26T18:01:06.840Z"
+    }
+  ],
+  "at": "2026-12-26T18:01:41.171Z"
+}
