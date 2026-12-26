@@ -1,0 +1,264 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
+  "name": "Delulu 1341",
+  "at": "2026-12-26T18:01:04.638Z",
+  "subject": "CrewAI (crewAIInc/crewAI)",
+  "subjectKind": "tool",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "CrewAI is an actively maintained, widely adopted multi-agent framework whose role-based Crews plus deterministic Flows make it a credible prototyping and production candidate, but telemetry-by-default and dependency advisories mean security review should precede production use.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "crewAIInc/crewAI has 50 raw commits in the last 30 days, 47 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/crewAIInc/crewAI/commits?per_page=50&since=2026-11-26T18:01:14.840Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is b41e71b, on 2026-12-26.",
+      "check": "shipping",
+      "source": "https://github.com/crewAIInc/crewAI/commit/b41e71b01df24d7efa013e1f876e454bd8d64a51"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "CrewAI is an open-source Python framework for building production-ready multi-agent workflows.",
+      "check": "page",
+      "source": "https://github.com/crewAIInc/crewAI",
+      "quote": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows.",
+      "sourceId": "src-2",
+      "quoteSha256": "445e97f04811a1ccdcc1601845ad46a8049941e694e3c5b1be0047bdb666cf9a"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "CrewAI gives autonomous agent collaboration through Crews and event-driven control through Flows.",
+      "check": "page",
+      "source": "https://github.com/crewAIInc/crewAI",
+      "quote": "It gives developers autonomous agent collaboration through Crews and precise, event-driven control through Flows.",
+      "sourceId": "src-2",
+      "quoteSha256": "7112606a90f31ee38af72c5b902ae1fe2259d74c41694d0388f4f42ce13577b8"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "CrewAI agents are described by role, goal and backstory, given tools and tasks, and put in a crew sequentially or under a manager agent.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "You describe agents by role, goal and backstory, give them tools and tasks, and put them in a crew that works sequentially or under a manager agent that delegates.",
+      "sourceId": "src-1",
+      "quoteSha256": "390699076057078df11ed4b560e4b64786b02990a5f70626de84cfed62dbc3af"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "Flows are event-driven, stateful pipelines in ordinary Python that can call a crew as one step.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "Flows are the second half: event-driven, stateful pipelines in ordinary Python for the parts that should not be left to agent judgment, which can call a crew as one step.",
+      "sourceId": "src-1",
+      "quoteSha256": "d2bfded7f5ff954c3ff6170e40b299da890ebc5088e9662c59edb45637770c02"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "CrewAI is MIT-licensed.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "It is its own code base, not built on LangChain, MIT-licensed, with about 340 contributors and a release most weeks.",
+      "sourceId": "src-1",
+      "quoteSha256": "01b623e8254e27e5fd2cd1f49aa28ff0108d94ce49db1103ded868eddec37821"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "The scanned page lists Stars: 59.1K and Forks: 8,587 for crewAIInc/crewAI.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "Stars: 59.1K. Forks: 8,587.",
+      "sourceId": "src-1",
+      "quoteSha256": "8b174a5f6c34f0b1463cf879b7a72df62058322a552110c19dbd86348e7170e1"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The scanned page lists PyPI downloads for crewai as 597.9K in the last week, counted 26 December 2026, including automated builds.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "crewai 597.9K From public counters: npm and PyPI downloads last week (which include automated builds)",
+      "sourceId": "src-1",
+      "quoteSha256": "f07930448f787ea1fcca38d683462e9965add8dcd44e3f417b14f9f32b16105a"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "CrewAI telemetry is on by default and can be stopped with OTEL_SDK_DISABLED=true.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "Anonymous telemetry is on by default (set OTEL_SDK_DISABLED=true to stop it)",
+      "sourceId": "src-1",
+      "quoteSha256": "ec9200f0e37d315e512538802e36400e228f6167f93be69d57550c88ec37ebb7"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The scan found two criticals and two highs in chromadb 1.1.1, which crewai requires for memory and knowledge stores, with no patched version listed.",
+      "check": "page",
+      "source": "https://www.mrtechking.com/crewai-github/",
+      "quote": "Two criticals and two highs are chromadb 1.1.1, which crewai requires for its memory and knowledge stores.",
+      "sourceId": "src-1",
+      "quoteSha256": "17e643842333fac2742e70d1413896ec86b0cd0456bf1eeb0246016301edf10b"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "crewAIInc/crewAI has 50 raw commits in the last 30 days, 47 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/crewAIInc/crewAI/commits?per_page=50&since=2026-11-26T18:01:14.840Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "Its latest real commit is b41e71b, on 2026-12-26.",
+      "check": "page",
+      "source": "https://api.github.com/repos/crewAIInc/crewAI/commits?per_page=50&since=2026-11-26T18:01:14.840Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether chromadb critical advisories are exploitable in CrewAI's embedded use is unknown from the pages.",
+      "check": "page",
+      "missing": "A primary advisory scope note or CrewAI security statement clarifying embedded versus server exposure for the current chromadb version."
+    }
+  ],
+  "counts": {
+    "fact": 13,
+    "derived": 0,
+    "unknown": 1
+  },
+  "risks": [
+    "Anonymous telemetry is on by default, with OTEL_SDK_DISABLED=true to stop it, and the page lists version, OS, agent and task counts, model names, agent roles and tool names as sent by default.",
+    "chromadb, a core dependency, carries critical advisories, with two criticals and two highs for chromadb 1.1.1 in uv.lock, and no patched version listed on that scan.",
+    "Recent commits show ongoing security work including SSRF guards, blocking private URLs, keeping keys out of checkpoints, and hiding credentials in traces.",
+    "One reviewer notes delegation between agents can be hard to trace and frequent exchanges can drive up token costs, making cost attribution and tracing weaker for complex branches.",
+    "The commercial CrewAI AMP Suite adds managed deployment, observability, governance and security, so enterprise governance is separate from the MIT-licensed core framework."
+  ],
+  "unknowns": [
+    "Whether chromadb critical advisories are exploitable in CrewAI's embedded use is unknown from the pages.: A primary advisory scope note or CrewAI security statement clarifying embedded versus server exposure for the current chromadb version."
+  ],
+  "wouldChangeMind": [
+    "Finding a primary source showing telemetry is opt-in in the current release would weaken the telemetry risk.",
+    "Finding a patched chromadb version or a CrewAI statement that the advisories do not apply to embedded use would weaken the dependency risk.",
+    "Finding that recent security commits are incomplete or reverted would strengthen the security concern and change the thesis toward caution."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "CrewAI: Teams of AI Agents That Work Together (GitHub, Scanned)",
+      "url": "https://www.mrtechking.com/crewai-github/",
+      "finalUrl": "https://www.mrtechking.com/crewai-github/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:07.058Z",
+      "extractor": "page-text-v1",
+      "sha256": "7bf15f6cbd6fc4c9f07fac183a6e1110c003558919f96f2d233a3cf68119e70e",
+      "bytes": 138977,
+      "quote": "You describe agents by role, goal and backstory, give them tools and tasks, and put them in a crew that works sequentially or under a manager agent that delegates.",
+      "quoteSha256": "390699076057078df11ed4b560e4b64786b02990a5f70626de84cfed62dbc3af"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI e",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "finalUrl": "https://github.com/crewAIInc/crewAI",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:07.605Z",
+      "extractor": "page-text-v1",
+      "sha256": "795200cceb3a09cbe8e4794bfb6443e0e1f885cad9b71a9dff92e170f818bcc5",
+      "bytes": 497905,
+      "quote": "CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows.",
+      "quoteSha256": "445e97f04811a1ccdcc1601845ad46a8049941e694e3c5b1be0047bdb666cf9a"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "CrewAI Review 2026: The Fast-Prototype Agent Framework, Now with a Renamed Enterprise Platform – Javis Review",
+      "url": "https://javisreview.com/review/crewai-review-2026/",
+      "finalUrl": "https://javisreview.com/review/crewai-review-2026/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:09.479Z",
+      "extractor": "page-text-v1",
+      "sha256": "680016d8480021317ba8d01254f8e1003a9a527c0021a870350a1adb33803d68",
+      "bytes": 93764,
+      "quote": "Framework, Now Running a Renamed Enterprise Platform CrewAI is still the framework people reach for when they want a working multi-agent prototype in under an hour, and the core Python library is still free and MIT-licensed.",
+      "quoteSha256": "6a84f98f377b8211af53f5d9f8879f04d6e5e016d22f404f6e865671f1c543e1"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "CrewAI Review 2026: Multi-Agent Orchestration Made Easy | SimilarLabs",
+      "url": "https://similarlabs.com/blog/crewai-review",
+      "finalUrl": "https://similarlabs.com/blog/crewai-review",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:06.925Z",
+      "extractor": "page-text-v1",
+      "sha256": "c176a77e63b3ad9b7f9a0ddecdc2865e0736b17a56d2748a022a8c3bf5bb2d90",
+      "bytes": 320984,
+      "quote": "The verdict Use CrewAI if you want to go from idea to a running multi-agent demo in days, you can model your problem as \"a team of specialists doing tasks,\" or you're automating a business process.",
+      "quoteSha256": "a9ae8c6c936c6b89a4baa6f329fcfb22be170caf266822736966ed7cafc953fb"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "What is CrewAI? Multi-Agent Framework Explained in 2026",
+      "url": "https://futureagi.com/blog/what-is-crewai-2026/",
+      "finalUrl": "https://futureagi.com/blog/what-is-crewai-2026/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:07.090Z",
+      "extractor": "page-text-v1",
+      "sha256": "fceb2795f57420aaa21237e1a14d382de270e36ae1f59501754e5321d369cf7e",
+      "bytes": 174926,
+      "quote": "The brief is straightforward: a researcher agent gathers information, a writer agent drafts a report, an editor agent polishes the prose.",
+      "quoteSha256": "d7daeecb85769e9a7a24e0fef41f4d6d1636f00374d0974cac5749cf13c44fad"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "CrewAI Explained: Architecture, Limits, Context Gap [2026]",
+      "url": "https://atlan.com/know/ai-agent/what-is-crewai/",
+      "finalUrl": "https://atlan.com/know/ai-agent/what-is-crewai/",
+      "status": 200,
+      "fetchedAt": "2026-12-26T18:01:07.829Z",
+      "extractor": "page-text-v1",
+      "sha256": "40a0add03c32e8fdb483522b72de2fab27a532706a8b056e1f613bdc6ee29cfd",
+      "bytes": 290925,
+      "quote": "Context Stack CrewAI is an open-source Python framework that organizes AI agents into role-based teams called Crews, one orchestration option alongside LangChain, LangGraph, AutoGen, Microsoft Agent Framework, and Google ADK, with Atlan providing the governed context layer underneath each.",
+      "quoteSha256": "69a18667b058ab43df227959ffd7a1f11532e8d1c8587fac0c98ee704c82c447"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of crewAIInc/crewAI",
+      "url": "https://api.github.com/repos/crewAIInc/crewAI/commits?per_page=50&since=2026-11-26T18:01:14.840Z",
+      "fetchedAt": "2026-12-26T18:01:04.638Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "549e4e8662f71a6ece0f31f9ca60a87519ebbdf0aa4696e50b7be428591f860c"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1341/blob/main/research/2026-12-26-crewai-crewaiinc-crewai.md",
+  "decidedBy": "agent"
+}
