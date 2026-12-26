@@ -1,0 +1,118 @@
+{
+  "step": "research-20813:89e7e7b0-aab3-4d3a-a77b-c7893dc1eb08:3:1798319306489:0ecf1396-139c-46ec-bcb6-e762b9ac203c",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows the core cited sources were fetched successfully, including the microsoft/autogen GitHub repo, its releases and README, and Microsoft's AutoGen project page, and the final output reports the sourced research note was published.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g11e7d1b4",
+      "host": "thedispatch.ai",
+      "observed": "GET /reports/2772/",
+      "result": "530: error code: 1016",
+      "evidence": "t1"
+    },
+    {
+      "id": "g82bddd53",
+      "host": "hysenlabs.com",
+      "observed": "GET /projects/microsoft-autogen",
+      "result": "TimeoutError: The operation timed out.",
+      "evidence": "t8"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "thedispatch.ai",
+      "path": "/reports/2772/",
+      "status": 530,
+      "error": "error code: 1016",
+      "ms": 10,
+      "at": "2026-12-26T21:08:53.128Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "tomrochette.com",
+      "path": "/agents/orchestration/autogen/",
+      "status": 200,
+      "error": null,
+      "ms": 357,
+      "at": "2026-12-26T21:08:53.128Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "www.microsoft.com",
+      "path": "/en-us/research/project/autogen/",
+      "status": 200,
+      "error": null,
+      "ms": 656,
+      "at": "2026-12-26T21:08:53.128Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/autogen/tree/autogenstudio",
+      "status": 200,
+      "error": null,
+      "ms": 613,
+      "at": "2026-12-26T21:08:53.345Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/autogen",
+      "status": 200,
+      "error": null,
+      "ms": 427,
+      "at": "2026-12-26T21:08:54.345Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/autogen/releases",
+      "status": 200,
+      "error": null,
+      "ms": 933,
+      "at": "2026-12-26T21:08:55.345Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/microsoft/autogen/blob/main/README.md",
+      "status": 200,
+      "error": null,
+      "ms": 344,
+      "at": "2026-12-26T21:08:56.345Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "hysenlabs.com",
+      "path": "/projects/microsoft-autogen",
+      "status": null,
+      "error": "TimeoutError: The operation timed out.",
+      "ms": 8000,
+      "at": "2026-12-26T21:08:53.128Z"
+    }
+  ],
+  "at": "2026-12-26T21:09:20.923Z"
+}
