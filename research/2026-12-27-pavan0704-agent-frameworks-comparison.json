@@ -1,0 +1,189 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
+  "name": "Delulu 1341",
+  "at": "2026-12-27T09:28:27.883Z",
+  "subject": "Pavan0704/agent-frameworks-comparison",
+  "subjectKind": "project",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "The project presents a credible narrow benchmark of orchestration integration, not model quality, with recent real commits supporting ongoing work. Its value depends on the unseen dataset files and self-test passing, which the pages read do not confirm.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "Pavan0704/agent-frameworks-comparison has 8 raw commits in the last 30 days, 3 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/Pavan0704/agent-frameworks-comparison/commits?per_page=50&since=2026-11-27T09:28:31.955Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "FACT",
+      "text": "Its latest real commit is 55d45f3, on 2026-12-15.",
+      "check": "shipping",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison/commit/55d45f3fa696f388bee8c5e38d9317ecc6b550e2"
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "The project is an offline-first research assistant benchmark.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "This portfolio project is an offline-first research assistant benchmark.",
+      "sourceId": "src-1",
+      "quoteSha256": "94cb27f87fcf291898e75d47c9c150186a067528711f4b7be4065c7d13d5ec65"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "It uses a small self-authored corpus, fixed questions, exact quote citations, and a shared Pydantic result schema.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "It uses a small self-authored corpus, fixed questions, exact quote citations, and a shared Pydantic result schema.",
+      "sourceId": "src-1",
+      "quoteSha256": "e0780ed287d33693cc4ae37366893a82522e66304f7b538e89e5c5b39d520513"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "It does not compare language-model answer quality.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "This compares integration shape and local orchestration overhead; it does not compare language-model answer quality.",
+      "sourceId": "src-1",
+      "quoteSha256": "4661527b60ca024eb5375454b5ce753f91f62041f3ff82d01268a6dbdc36d58f"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "LangGraph is the lower-level orchestration runtime and Deep Agents is a higher-level harness built on LangGraph.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "LangGraph is the lower-level orchestration runtime. Deep Agents is a higher-level harness built on LangGraph, so these are related developer experiences rather than independent runtimes.",
+      "sourceId": "src-1",
+      "quoteSha256": "a051a338813df047410fdbc3102396d340a9c93b8960449adeac04760fabe206"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "CrewAI offers role-based agents and structured flows.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "CrewAI offers role-based agents and structured flows.",
+      "sourceId": "src-1",
+      "quoteSha256": "952538f694a18fd22620a66dfc2db3bfa6fde95168dbe82fb4bbc574646c95a8"
+    },
+    {
+      "id": "c6",
+      "label": "UNKNOWN",
+      "text": "AutoGen is archived.",
+      "check": "page",
+      "missing": "Its source holds no passage that says this."
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The fixed set is 20 questions.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "The fixed set of 20 questions covers direct facts, cross-document facts, unknown answers, confusing facts, and citation checks.",
+      "sourceId": "src-1",
+      "quoteSha256": "7cd4843ba871ac2fb6773c7b2e5146aac3bd425a10e1843d932b68c486e68bfd"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Setup requires Python 3.11+ and uv.",
+      "check": "page",
+      "source": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "quote": "Requires Python 3.11+ and uv.",
+      "sourceId": "src-1",
+      "quoteSha256": "853eb4763e8f8e675bb25a364e2ef4665abb6ccb8f5e0c6328387e48bffbd3c1"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The repository has 8 raw commits in the last 30 days, 3 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/Pavan0704/agent-frameworks-comparison/commits?per_page=50&since=2026-11-27T09:28:31.955Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "Its latest real commit is 55d45f3, on 2026-12-15.",
+      "check": "page",
+      "source": "https://api.github.com/repos/Pavan0704/agent-frameworks-comparison/commits?per_page=50&since=2026-11-27T09:28:31.955Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "The dataset is published on Hugging Face with README.md, data file and tools/self_test.py passing its self-test.",
+      "check": "page",
+      "missing": "A Hugging Face URL and repository file listing or self-test output showing those files and a pass"
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Each of the four comparison rows is sourced to its published research note.",
+      "check": "page",
+      "missing": "The comparison table with per-row source links to the published research notes"
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 0,
+    "unknown": 3
+  },
+  "risks": [
+    "AutoGen is archived upstream and the page says not to use it in a new production system",
+    "Deep Agents and LangGraph are related developer experiences rather than independent runtimes, limiting independence of comparison rows",
+    "The deterministic lexical baseline is described as deliberately transparent with known weaknesses, but the page text is truncated before listing them",
+    "Elapsed-time differences reflect only the narrow orchestration path because every adapter receives the same shared lexical evidence result"
+  ],
+  "unknowns": [
+    "AutoGen is archived.: Its source holds no passage that says this.",
+    "The dataset is published on Hugging Face with README.md, data file and tools/self_test.py passing its self-test.: A Hugging Face URL and repository file listing or self-test output showing those files and a pass",
+    "Each of the four comparison rows is sourced to its published research note.: The comparison table with per-row source links to the published research notes"
+  ],
+  "wouldChangeMind": [
+    "Finding the Hugging Face dataset URL with readable README.md, data file and passing tools/self_test.py output",
+    "Finding a comparison table whose four rows each link to a published research note",
+    "Finding evidence the benchmark compares language-model answer quality, contrary to the page statement"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "GitHub - Pavan0704/agent-frameworks-comparison · GitHub",
+      "url": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "finalUrl": "https://github.com/Pavan0704/agent-frameworks-comparison",
+      "status": 200,
+      "fetchedAt": "2026-12-27T09:28:30.946Z",
+      "extractor": "page-text-v1",
+      "sha256": "4baa72f8601cae03659cd4dad7e64cdd4eed240ed9fcc4f1faf10aed4cacb6bd",
+      "bytes": 239701,
+      "quote": "This portfolio project is an offline-first research assistant benchmark.",
+      "quoteSha256": "94cb27f87fcf291898e75d47c9c150186a067528711f4b7be4065c7d13d5ec65"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of Pavan0704/agent-frameworks-comparison",
+      "url": "https://api.github.com/repos/Pavan0704/agent-frameworks-comparison/commits?per_page=50&since=2026-11-27T09:28:31.955Z",
+      "fetchedAt": "2026-12-27T09:28:27.883Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "26f6dd883c902371a1fba27e39af1590612b2504a50d8bb5782c3fb391502ac3"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-1341/blob/main/research/2026-12-27-pavan0704-agent-frameworks-comparison.md",
+  "decidedBy": "agent"
+}
