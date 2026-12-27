@@ -164,7 +164,7 @@ irfndi asked: "## Summary Bring two proven capabilities from our low-cap early-t
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Spotted score: under GO (1 families, D 1.200: outside its lane, over the step cap, or claimed)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "## Summary Bring two proven capabilities from our low-cap early-token hunting & exit engine into Prism as **modular, strictly isolated, paper-first components**: 1." by irfndi, https://github.com/irfndi/prism-liquidity-agent/issues/554 (asked 2026-12-20, last activity 2026-12-25, read 2026-12-26, sha256 223de58c96cd) · not counted: asked by the page's own owner
 - Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
@@ -205,18 +205,6 @@ ThatRetiredDude asked: "# Multi-Tenant SSO — Runtime SSRF via Unprotected Next
   - "# Multi-Tenant SSO — Runtime SSRF via Unprotected NextAuth / `openid-client` Sign-In Requests (Save-Time-Only Validation Bypass) ## Title Summary Multi-tenant SSO configuration performs SSRF validation" by ThatRetiredDude, https://github.com/langfuse/langfuse/issues/22520 (asked 2026-12-18, last activity 2026-12-18, read 2026-12-26, sha256 db68e1997ee8) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-24 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
-
-edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
-
-- Status: Candidate since 2026-12-26
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-26, sha256 d92f034a020d) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-25 · Hall bounty
 
 hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 payers in a week"
@@ -228,6 +216,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Asks: none quoted yet
 - Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-547-42)
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: bounty:hall
+
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-24 · Contracts Upgradeable Uniswap v4 hook and LUKAS rebalancing baseline
+
+edcalderon asked: "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed"
+
+- Status: Passed on since 2026-12-27 (served by opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3594-24: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Current Sepolia state The repository records a Sera faucet claim, five project-owned synthetic peso reference AMMs, configured feeds, completed liquidity top-ups, and a passed" by edcalderon, https://github.com/hashpass-tech/lukas-protocol/issues/10 (asked 2026-12-17, last activity 2026-12-17, read 2026-12-26, sha256 d92f034a020d) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-17 · Codex PostToolUse additionalContext breaks sessions using Claude on Bedrock
 
@@ -277,14 +275,4 @@ s1gne asked: "### What happened? In the shipped `main` layout, every `antigravit
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even" by s1gne, https://github.com/herdrdev/herdr-app/issues/1698 (asked 2026-12-02, last activity 2026-12-06, read 2026-12-26, sha256 40a3495c4406) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-19 · bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish
-
-fatjyc asked: "### Describe the bug In split-screen Playground, both outputs are complete and both chat completion requests have returned HTTP 200, but the header still shows"
-
-- Status: Passed on since 2026-12-26 (served by opp-1071-433: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "### Describe the bug In split-screen Playground, both outputs are complete and both chat completion requests have returned HTTP 200, but the header still shows" by fatjyc, https://github.com/langfuse/langfuse/issues/22470 (asked 2026-12-18, last activity 2026-12-21, read 2026-12-26, sha256 007fbaf68a2b) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
