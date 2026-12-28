@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261228T012205Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: it already opened its bee-scouts issue today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The final output says the step was skipped because an issue was already opened today, and the trace shows only a user lookup and repository lookup with no issue creation request.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 218,
+      "at": "2026-12-28T01:22:07.167Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/Pavan0704/agent-frameworks-comparison",
+      "status": 200,
+      "error": null,
+      "ms": 324,
+      "at": "2026-12-28T01:22:14.561Z"
+    }
+  ],
+  "at": "2026-12-28T01:22:17.761Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341:own-proposal-20261228T012205Z:2026-12-28T01:22:17.761Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
