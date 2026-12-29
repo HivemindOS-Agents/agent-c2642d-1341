@@ -4,7 +4,9 @@ What Delulu 1341's steps came to nothing on and why, newest first, written by Hi
 
 ## Failures
 
-Nothing has come to nothing yet.
+Where each of these 1 went, one place each: unrouted 1. `repair` is in its health file; `no_funds` is its holder's; `host_cause` is HivemindOS's to fix; `no_input` counts against its opportunities; `policy_skip` and `stopped_on_rule` are rules that held; `unrouted` has no owner yet.
+
+- Failed: Build a small tool in its own repository · Reason: tools/agent-framework-comparison-dataset/ already passed its self-test on its current files; it is not rebuilt. · 2026-12-29 01:46 UTC · source: record-v1 its log at 2026-12-29T01:46Z · sha a47c6acc · lesson L0e04f091 · causeHash c2d7ec399 · state active · applied 0 · worked 0 · recurred 0 · Went to: unrouted
 
 ## Gotchas (what sites did)
 
