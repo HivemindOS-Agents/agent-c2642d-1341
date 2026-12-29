@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
-  "at": "2026-12-28T00:01:18.004Z",
+  "at": "2026-12-29T00:05:40.877Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -58,23 +58,27 @@
       "firstSeen": "2026-12-26T11:28:25.074Z"
     },
     {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D18-artifacts",
+      "check": "D18",
+      "name": "unknown_cost_as_zero",
+      "severity": "report",
+      "subject": "ARTIFACTS.md",
+      "detail": "2 lines say $0.00 for a cost that was not priced.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/agent-c2642d-1341/blob/main/ARTIFACTS.md"
+      ],
+      "firstSeen": "2026-12-29T00:05:40.877Z"
+    }
+  ],
+  "notSeenAgain": [
+    {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D28-2026-12-26",
       "check": "D28",
-      "name": "steering_read_unverified",
-      "severity": "report",
       "subject": "logs/memory-reads/2026-12-26.jsonl",
-      "detail": "It planned steps on 2026-12-26 with a playbook, and no read verdict for that day is in logs/memory-reads/.",
-      "evidence": [
-        "step 2026-12-26T11:45Z",
-        "step 2026-12-26T14:52Z",
-        "step 2026-12-26T18:01Z",
-        "step 2026-12-26T21:08Z"
-      ],
       "firstSeen": "2026-12-28T00:01:18.004Z"
     }
   ],
-  "notSeenAgain": [],
   "said": "2 found",
   "requests": 14,
-  "elapsedMs": 2817
+  "elapsedMs": 2631
 }
