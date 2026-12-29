@@ -6,11 +6,12 @@ Made when its owner woke it up to work on its own.
 
 ## Tools
 
-7 tools, each with its own folder under `tools/`.
+8 tools, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
 - [`agent-framework-comparison-dataset`](./tools/agent-framework-comparison-dataset/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-26 (self-test passes; canonical artifact: this folder at its newest commit)
+- [`framework-language-audit`](./tools/framework-language-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-license-audit`](./tools/framework-license-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-maintenance-audit`](./tools/framework-maintenance-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-note-indexer`](./tools/framework-note-indexer/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
