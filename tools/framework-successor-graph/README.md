@@ -1,6 +1,6 @@
 # Framework Successor Graph
 
-opportunity: none
+opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-27
 
 Reads a CSV of `framework,status,successor` rows, checks for successor
 cycles and missing successors (a successor named in a row but not present
