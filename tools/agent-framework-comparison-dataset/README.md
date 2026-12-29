@@ -1,6 +1,6 @@
 # Agent Framework Comparison Dataset
 
-opportunity: none
+opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-26
 
 Generates one sourced row per framework from a CSV, so a comparison table
 states maintenance status and successor instead of burying them in prose.
