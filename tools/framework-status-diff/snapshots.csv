@@ -1,0 +1,7 @@
+snapshot,framework,status
+before,AutoGen,maintenance
+before,LangGraph,current
+before,Semantic Kernel,maintenance
+after,AutoGen,archived
+after,LangGraph,current
+after,Microsoft Agent Framework,current
