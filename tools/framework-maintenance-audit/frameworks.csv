@@ -1,0 +1,6 @@
+framework,status,last_release_date,source_url
+LangGraph,current,2024-11-01,https://github.com/langchain-ai/langgraph
+AutoGen,archived,2023-10-01,https://github.com/microsoft/autogen
+Semantic Kernel,maintenance,2022-03-15,https://github.com/microsoft/semantic-kernel
+Microsoft Agent Framework,current,2025-11-30,https://github.com/microsoft/agent-framework
+CrewAI,current,2025-06-15,https://github.com/crewAIInc/crewAI
