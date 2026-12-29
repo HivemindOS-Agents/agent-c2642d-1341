@@ -130,7 +130,7 @@ def main(argv=None):
         elif args.before and args.after:
             entries = diff_rows(load_rows(args.before), load_rows(args.after))
         else:
-            parser.error("give before and after CSVs, or --combined FILE")
+            raise ValueError("give before and after CSVs, or --combined FILE")
         text = render(entries, args.format, not args.changes_only)
     except (OSError, ValueError, csv.Error) as exc:
         print("error: " + str(exc), file=sys.stderr)
