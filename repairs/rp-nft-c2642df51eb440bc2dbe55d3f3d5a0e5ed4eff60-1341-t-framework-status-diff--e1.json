@@ -1,0 +1,63 @@
+{
+  "v": 1,
+  "kind": "repair-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
+  "repair": "rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-t-framework-status-diff",
+  "episode": 1,
+  "repairKind": "selfTest",
+  "artifact": "framework-status-diff",
+  "source": {
+    "type": "runner",
+    "ref": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52469425777",
+    "health": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341.json"
+  },
+  "cause": {
+    "text": "Summary: added=1, removed=1, changed=1, unchanged=1",
+    "hash": "summary: added=# removed=# changed=# unchanged=#",
+    "laterCauses": [],
+    "hashes": [
+      "summary: added=# removed=# changed=# unchanged=#"
+    ]
+  },
+  "openedAt": "2026-12-29T07:03:42.000Z",
+  "states": [
+    "OPEN",
+    "REPAIR_ATTEMPTED",
+    "RELEASED"
+  ],
+  "counters": {
+    "failedAttempts": 1,
+    "sameCause": 1,
+    "recurrences": 0
+  },
+  "escalation": null,
+  "fix": {
+    "commits": [
+      "d7ffb0db860a"
+    ],
+    "by": "agent"
+  },
+  "verification": {
+    "kind": "runner",
+    "link": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52474134417"
+  },
+  "close": {
+    "kind": "fixed-verified",
+    "closedBy": "code: self-test runner passed on the base commit's check (https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52474134417)",
+    "at": "2026-12-29T07:36:22.000Z",
+    "removedWithoutClosure": false,
+    "why": null
+  },
+  "check": {
+    "tested": "cause",
+    "unusedData": true,
+    "why": "The original failing check, as it stood before the fix, passed on the new code."
+  },
+  "recheckDue": "2027-01-05T07:36:22.000Z",
+  "cause_code": "selftest-assert-failed",
+  "cause_class": "defect",
+  "cause_line": "A self-test assertion failed.",
+  "raw_reason_url": "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/health/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341.json",
+  "runVerdict": "pass",
+  "limitations": []
+}
