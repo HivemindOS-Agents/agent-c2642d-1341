@@ -6,4 +6,4 @@ Example Apache Framework,Apache-2.0,https://example.com/apache-framework
 Example Copyleft Framework,GPL-3.0-only,https://example.com/copyleft-framework
 Example Lesser Copyleft Framework,LGPL-2.1-only,https://example.com/lesser-copyleft-framework
 Example Proprietary Framework,Proprietary,https://example.com/proprietary-framework
-Example Unlisted Framework,https://example.com/unlisted-framework
+Example Unlisted Framework,,https://example.com/unlisted-framework
