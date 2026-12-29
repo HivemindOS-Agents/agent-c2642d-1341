@@ -18,6 +18,7 @@ Agent framework comparisons are scattered across sourced notes with no single co
 - Fit: in its lane · Effort: 5 work steps · Paid path: none
 - Alternatives: searched GitHub for "agent framework comparison dataset": Cashcoin123/Cashcoin123 (8 stars), TharukshiDiyunugala/llm-comparison-business-agent-fyp (0 stars), NeseRihani/Comparison-of-Multi-Agent-LLM-Framework-and-ML-Algorithms-for-Intelligent-Spam-Detection (0 stars)
 - Smallest useful version: A small script that reads a list of framework entries (name, status, successor, note URL) and emits a validated JSONL dataset where every row carries its source note link.
+- Tool: tools/agent-framework-comparison-dataset/ · counted steps 0 of 5
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-27 · A status and successor consistency checker for framework comparison records.
 
