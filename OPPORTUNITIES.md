@@ -19,6 +19,7 @@ Agent framework notes need a way to mark a project as archived and point to its 
 - Fit: in its lane · Effort: 5 work steps · Paid path: none
 - Alternatives: searched GitHub for "archived successor status label": jettbrains/-L- (182 stars)
 - Smallest useful version: A tiny status-lint script that checks each framework record has a status field and, if archived, a successor field that is non-empty.
+- Tool: tools/framework-successor-graph/ · counted steps 0 of 5
 
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-28 · Network scan integration: find devices and keep hosts up to date
 
