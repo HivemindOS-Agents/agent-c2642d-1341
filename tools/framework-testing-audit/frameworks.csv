@@ -1,0 +1,8 @@
+framework,has_tests,test_framework,source_url
+Django,true,pytest,https://www.djangoproject.com/
+Flask,true,unittest,https://flask.palletsprojects.com/
+Rails,true,RSpec,https://rubyonrails.org/
+Express,true,Jest,https://expressjs.com/
+Laravel,true,PHPUnit,https://laravel.com/
+OldLib,false,,https://example.com/oldlib
+Legacy,false,CustomHarness,https://example.com/legacy
