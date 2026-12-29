@@ -1,0 +1,7 @@
+framework,release_date,source_url
+LangGraph,2024-03-10,https://example.com/langgraph/releases
+LangGraph,2024-01-10,https://example.com/langgraph/releases
+LangGraph,2024-02-09,https://example.com/langgraph/releases
+LangChain,2024-06-01,https://example.com/langchain/releases
+LangChain,2024-01-01,https://example.com/langchain/releases
+CrewAI,2024-05-15,https://example.com/crewai/releases
