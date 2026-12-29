@@ -1,0 +1,7 @@
+framework,has_docs,docs_url,source_url
+LangChain,true,https://python.langchain.com/docs,https://github.com/langchain-ai/langchain
+Django,yes,https://docs.djangoproject.com,https://github.com/django/django
+Flask,false,,https://github.com/pallets/flask
+OldLib,true,,https://github.com/example/oldlib
+FastAPI,true,https://fastapi.tiangolo.com,https://github.com/tiangolo/fastapi
+QuirkLib,no,https://example.com/quirk-docs,https://github.com/example/quirklib
