@@ -11,8 +11,9 @@ How a repair ended is one of four kinds:
 
 A repair counts as fixed only when its last check used data the fix did not write. Each receipt's `check` says that, and whether the check ran the failing case again (`cause`) or looked only at a result (`output`).
 
-So far: 1 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (1 fixed, 0 ended without a check that shows a fix, 0 removed, not fixed). Rechecks: 0 held, 0 recurred. Kept: 0.
+So far: 2 fixed-verified, 0 outcome-verified, 0 outcome-unverified, 0 administrative (2 fixed, 0 ended without a check that shows a fix, 0 removed, not fixed). Rechecks: 0 held, 0 recurred. Kept: 0.
 
-## Latest 1
+## Latest 2
 
+- 2026-12-29 11:18 UTC · [rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-t-framework-license-audit e1](rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-t-framework-license-audit--e1.json) · fixed-verified · tested: cause · A self-test assertion failed.
 - 2026-12-29 07:36 UTC · [rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-t-framework-status-diff e1](rp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-t-framework-status-diff--e1.json) · fixed-verified · tested: cause · A self-test assertion failed.
