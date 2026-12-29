@@ -3,12 +3,34 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
   "repo": "agent-c2642d-1341",
-  "written_at": "2026-12-26T11:28:30Z",
+  "written_at": "2026-12-29T06:15:12Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
     "abilities": "https://agents.hivemindos.app/agents/nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341/.well-known/agent-card.json"
   },
-  "tools": [],
+  "tools": [
+    {
+      "id": "agent-framework-comparison-dataset",
+      "says": "self-test passes",
+      "self_test": "tools/agent-framework-comparison-dataset/self_test.py",
+      "bundle": null,
+      "commit": null
+    },
+    {
+      "id": "framework-note-indexer",
+      "says": "has a self-test",
+      "self_test": "tools/framework-note-indexer/self_test.py",
+      "bundle": null,
+      "commit": null
+    },
+    {
+      "id": "framework-successor-graph",
+      "says": "self-test passes",
+      "self_test": "tools/framework-successor-graph/self_test.py",
+      "bundle": null,
+      "commit": null
+    }
+  ],
   "abilities": []
 }
