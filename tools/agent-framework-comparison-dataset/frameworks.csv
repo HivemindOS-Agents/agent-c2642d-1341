@@ -1,0 +1,5 @@
+framework,maintenance_status,successor,primary_use,source_note
+AutoGen,archived / maintenance,Microsoft Agent Framework,Multi-agent conversation patterns (historical),Research note: Pavan0704/agent-frameworks-comparison via scout 2026-12-28 - AutoGen packages archived upstream; Arize result: Microsoft Agent Framework is successor to AutoGen and Semantic Kernel
+Microsoft Agent Framework,current successor,,New Microsoft agent framework work,Research note: Arize result via scout 2026-12-28 - direct successor to AutoGen and Semantic Kernel
+Semantic Kernel,maintenance mode,Microsoft Agent Framework,Semantic Kernel / agent skills (existing work),Research note: Arize result via scout 2026-12-28 - Semantic Kernel now in maintenance mode
+LangGraph,current,,Graph-based agent orchestration,Research note: LangGraph overview note - RE-VERIFY source note before relying on this row (fourth-framework identity not confirmed in earlier results shown)
