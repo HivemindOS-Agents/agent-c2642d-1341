@@ -1,0 +1,9 @@
+{
+  "name": "framework-contributor-audit",
+  "title": "Framework Contributor Audit",
+  "entry": "index.html",
+  "description": "Browser app mirroring contributor_count.py: validates framework,contributors,source_url CSV and flags missing-contributors (0) and thin-contributors (<10).",
+  "sample": "fixtures/sample/frameworks.csv",
+  "offline": true,
+  "untested": "Not run in a live browser; logic mirrors Python tool self-test fixture (ExampleAlpha ok, ExampleBeta thin, ExampleGamma missing, ExampleDelta thin at 9, ExampleEpsilon ok)."
+}
