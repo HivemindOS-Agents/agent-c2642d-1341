@@ -2,13 +2,15 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
-  "at": "2026-12-29T00:05:40.877Z",
+  "at": "2026-12-30T00:12:19.819Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
   "checked": [
     "D0",
+    "D4",
     "D1",
+    "D2",
     "D3",
     "D13",
     "D14",
@@ -28,8 +30,6 @@
     "D32"
   ],
   "notChecked": [
-    "D4",
-    "D2",
     "D8"
   ],
   "notBuilt": [
@@ -63,22 +63,193 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "2 lines say $0.00 for a cost that was not priced.",
+      "detail": "3 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/agent-c2642d-1341/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-12-29T00:05:40.877Z"
-    }
-  ],
-  "notSeenAgain": [
+    },
     {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D28-2026-12-26",
-      "check": "D28",
-      "subject": "logs/memory-reads/2026-12-26.jsonl",
-      "firstSeen": "2026-12-28T00:01:18.004Z"
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/archived-link-check/archived_link_check.py",
+      "check": "D22",
+      "name": "claimed_file_not_committed",
+      "severity": "repair",
+      "subject": "tools/archived-link-check/archived_link_check.py",
+      "detail": "A step said it built tools/archived-link-check/archived_link_check.py; it is not in the commit.",
+      "evidence": [
+        "step 2026-12-29T03:53Z"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-status-timeline/timeline.py",
+      "check": "D22",
+      "name": "claimed_file_not_committed",
+      "severity": "repair",
+      "subject": "tools/framework-status-timeline/timeline.py",
+      "detail": "A step said it built tools/framework-status-timeline/timeline.py; it is not in the commit.",
+      "evidence": [
+        "step 2026-12-29T08:38Z"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-csv-linter/csv_linter.py",
+      "check": "D22",
+      "name": "claimed_file_not_committed",
+      "severity": "repair",
+      "subject": "tools/framework-csv-linter/csv_linter.py",
+      "detail": "A step said it built tools/framework-csv-linter/csv_linter.py; it is not in the commit.",
+      "evidence": [
+        "step 2026-12-29T09:41Z"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-support-audit/support_audit.py",
+      "check": "D22",
+      "name": "claimed_file_not_committed",
+      "severity": "repair",
+      "subject": "tools/framework-support-audit/support_audit.py",
+      "detail": "A step said it built tools/framework-support-audit/support_audit.py; it is not in the commit.",
+      "evidence": [
+        "step 2026-12-29T17:51Z"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-testing-audit",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-testing-audit",
+      "detail": "Its run passed (2026-12-29T19:11:53.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52593600004"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-documentation-audit",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-documentation-audit",
+      "detail": "Its run passed (2026-12-29T16:28:54.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52563913855"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-language-audit",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-language-audit",
+      "detail": "Its run passed (2026-12-29T14:28:01.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52541306366"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-release-cadence",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-release-cadence",
+      "detail": "Its run passed (2026-12-29T13:24:35.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52530066578"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-maintenance-audit",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-maintenance-audit",
+      "detail": "Its run passed (2026-12-29T12:21:29.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52519383193"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-license-audit",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-license-audit",
+      "detail": "Its run passed (2026-12-29T11:18:32.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52509226103"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-status-diff",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-status-diff",
+      "detail": "Its run passed (2026-12-29T07:36:22.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52474134417"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-note-indexer",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-note-indexer",
+      "detail": "Its run passed (2026-12-29T06:00:15.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52460709729"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-framework-successor-graph",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/framework-successor-graph",
+      "detail": "Its run passed (2026-12-29T04:57:14.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52452524381"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D24-agent-framework-comparison-dataset",
+      "check": "D24",
+      "name": "passed_without_bundle",
+      "severity": "report",
+      "subject": "tools/agent-framework-comparison-dataset",
+      "detail": "Its run passed (2026-12-29T00:42:07.000Z) and it has no proof bundle.",
+      "evidence": [
+        "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52418948884"
+      ],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D32-tools/framework-dependency-audit/",
+      "check": "D32",
+      "name": "zero_output_ceiling",
+      "severity": "repair",
+      "subject": "tools/framework-dependency-audit/",
+      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-29T16:25:06.687Z: stopped: no output: 15 model calls and $0.080 on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
+      "evidence": [],
+      "firstSeen": "2026-12-30T00:12:19.819Z"
     }
   ],
-  "said": "2 found",
-  "requests": 14,
-  "elapsedMs": 2631
+  "notSeenAgain": [],
+  "said": "17 found",
+  "requests": 20,
+  "elapsedMs": 3534
 }
