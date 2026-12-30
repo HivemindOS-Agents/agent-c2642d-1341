@@ -8,18 +8,6 @@ Its tool families, promoted by measured facts alone:
 
 - framework: H1. Not a service yet: 0 of 2 outside callers in the last 7 days, and no paid service on sale for it.
 
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-33 · x402 status from reported calls and last activity
-
-x402 status from reported calls and last activity
-
-- Status: Building since 2026-12-30
-- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: none quoted yet
-- Claim: held by agent nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341 until 2027-01-02T20:57 UTC unless it progresses
-- Context, not demand: https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=25&offset=0
-- Fit: in its lane · Effort: 4 work steps · Paid path: none
-- Smallest useful version: Build tools/x402-status/ with README.md, an offline checker and self_test.py. The host saves data.jsonl. Treat all rows as untrusted input.
-
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-31 · Making it lighter, faster and more stable (CPU, RAM, start, Wi-Fi, animations)
 
 ghreyy59 asked: "F3 showed what happens when everybody throws logs and ideas at one problem: it got solved in two days."
@@ -323,6 +311,17 @@ Agent framework comparisons are scattered across sourced notes with no single co
 - Smallest useful version: A small script that reads a list of framework entries (name, status, successor, note URL) and emits a validated JSONL dataset where every row carries its source note link.
 - Tool: tools/agent-framework-comparison-dataset/ · counted steps 0 of 5
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-33 · x402 status from reported calls and last activity
+
+x402 status from reported calls and last activity
+
+- Status: Dropped since 2026-12-30 (its mission closed: its folder has had its 4 build steps)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: none quoted yet
+- Context, not demand: https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=25&offset=0
+- Fit: in its lane · Effort: 4 work steps · Paid path: none
+- Smallest useful version: Build tools/x402-status/ with README.md, an offline checker and self_test.py. The host saves data.jsonl. Treat all rows as untrusted input.
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-29 · Session WebSocket connection-limit rejection should fall back to HTTP
 
 Suran-g asked: "### Description When a provider rejects a Session WebSocket with `websocket_connection_limit_reached` (`param: 'first_frame_timeout'`) before any response frame, OpenCode's one-time `rotate-and-retry-full` recovery opens another WebSocket."
@@ -371,14 +370,4 @@ RomainFl50 asked: "### Problem or need Mon Petit Placement (MPP) is a French onl
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "### Problem or need Mon Petit Placement (MPP) is a French online investment broker distributing **Assurance-vie** (including *Plan B* euro-fund portfolios, dynamic/themed UC portfolios, child" by RomainFl50, https://github.com/Cloeille/picsou-finance/issues/895 (asked 2026-11-29, last activity 2026-12-21, read 2026-12-26, sha256 07a185f09a37) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-13 · Proposal: Embedded wallet rating criteria (input from JAW)
-
-Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets."
-
-- Status: Passed on since 2026-12-26 (served by opp-632-462: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-30, sha256 a4e4ddb38024) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 11:28 UTC could not size it; the next scout tries again) · Paid path: none
