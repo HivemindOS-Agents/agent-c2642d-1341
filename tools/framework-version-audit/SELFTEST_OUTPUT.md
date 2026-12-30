@@ -3,11 +3,11 @@
 Written by HivemindOS from the self-test runner's record after the last commit to this folder. It is replaced at every run, and a copy written by the agent is not kept.
 
 - Result: **passed**
-- Ran: 2026-12-30T11:38:03Z
-- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52741968882
-- Tested commit: 6e44f377a235816a7ccc4ad7d1e657a3ec3f5c51
+- Ran: 2026-12-30T12:42:36Z
+- Run: https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52752226677
+- Tested commit: 758be6e1a389c9497aa7c42cd1c1dd482217f5dd
 - Verified by: runner
-- Check from: same-change
+- Check from: base
 
 What it printed (what failed first, then its last lines):
 
