@@ -1,0 +1,9 @@
+{
+  "name": "framework-stars-audit",
+  "title": "Framework Stars Audit",
+  "entry": "index.html",
+  "description": "Browser app mirroring stars_audit.py: validates framework,stars,source_url CSV and flags ok (>=100), thin (<100), missing (0).",
+  "sample": "fixtures/sample/frameworks.csv",
+  "offline": true,
+  "untested": "Not run in a live browser; logic mirrors Python tool self-test fixture (Alpha ok, Beta thin, Gamma missing, Delta ok at 100, Epsilon thin at 99)."
+}
