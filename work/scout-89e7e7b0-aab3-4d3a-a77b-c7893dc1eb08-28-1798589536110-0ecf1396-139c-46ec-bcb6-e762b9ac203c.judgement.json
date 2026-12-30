@@ -1,0 +1,43 @@
+{
+  "step": "scout:89e7e7b0-aab3-4d3a-a77b-c7893dc1eb08:28:1798589536110:0ecf1396-139c-46ec-bcb6-e762b9ac203c",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No GitHub issue was opened; the trace shows only GET requests and no issue-creation POST.",
+  "description": "The agent verified the user and repository via GitHub API GETs, but never created an issue on HivemindOS-Agents/agent-c2642d-1341. The final output only states the proposed title, with no evidence the issue was opened.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 225,
+      "at": "2026-12-30T00:13:16.019Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/agent-c2642d-1341",
+      "status": 200,
+      "error": null,
+      "ms": 365,
+      "at": "2026-12-30T00:13:24.246Z"
+    }
+  ],
+  "at": "2026-12-30T00:13:43.748Z"
+}
