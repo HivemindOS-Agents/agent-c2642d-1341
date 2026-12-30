@@ -1,0 +1,9 @@
+{
+  "name": "framework-forks-audit",
+  "title": "Framework Forks Audit",
+  "entry": "index.html",
+  "description": "Browser app mirroring forks_audit.py: validates framework,forks,source_url CSV and flags missing (0) and thin (1-9).",
+  "sample": "fixtures/sample/frameworks.csv",
+  "offline": true,
+  "untested": "Not run in a live browser; logic mirrors Python tool self-test fixture (AlphaKit ok, BetaKit ok, GammaKit ok at 10, TinyKit thin, NineKit thin at 9, ZeroKit missing)."
+}
