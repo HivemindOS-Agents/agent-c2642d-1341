@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framework Contributor Audit</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}
+textarea{width:100%;min-height:140px;font-family:ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;margin-top:1rem}
+th,td{border:1px solid #ccc;padding:.4rem;text-align:left}
+.missing-contributors{color:#b00020}.thin-contributors{color:#8a5a00}.ok{color:#146c2e}
+</style>
+</head>
+<body>
+<h1>Framework Contributor Audit</h1>
+<p>Browser version of <code>contributor_count.py</code>. Validates exact header <code>framework,contributors,source_url</code>, required fields, http(s) URLs, non-negative integer contributors, and case-insensitive duplicate frameworks. Flags: <strong>missing-contributors</strong> (0), <strong>thin-contributors</strong> (&lt;10), <strong>ok</strong> (&gt;=10). No network is used. Untested in a live browser; logic mirrors the Python tool and its self-test fixture.</p>
+<label for="csv">CSV</label>
+<textarea id="csv" spellcheck="false"></textarea>
+<p><button id="run">Audit</button> <button id="sample">Load sample</button> <input type="file" id="file" accept=".csv,text/csv"></p>
+<div id="out" aria-live="polite"></div>
+<script>
+const SAMPLE = "framework,contributors,source_url\nExampleAlpha,42,https://example.com/alpha\nExampleBeta,5,https://example.com/beta\nExampleGamma,0,https://example.com/gamma\nExampleDelta,9,https://example.com/delta\nExampleEpsilon,120,https://example.com/epsilon\n";
+function splitLine(line){ const out=[]; let cur="", q=false; for(let i=0;i<line.length;i++){ const c=line[i]; if(c==='"'){ if(q && line[i+1]==='"'){cur+='"'; i++;} else q=!q; } else if(c===',' && !q){ out.push(cur); cur=""; } else cur+=c; } out.push(cur); return out; }
+function parseCsv(text){
+  const lines = text.split(/\r?\n/).filter(function(l){return l.trim()!=="";});
+  if(!lines.length) throw new Error("empty CSV: missing header");
+  const header = splitLine(lines[0].trim());
+  if(JSON.stringify(header)!==JSON.stringify(["framework","contributors","source_url"])) throw new Error("header must be exactly framework,contributors,source_url");
+  const seen={}, rows=[];
+  for(let n=1;n<lines.length;n++){
+    const line=n+1, rec=splitLine(lines[n]);
+    if(rec.length!==3) throw new Error("line "+line+": expected 3 fields, got "+rec.length);
+    const framework=rec[0].trim(), contribText=rec[1].trim(), sourceUrl=rec[2].trim();
+    if(!framework) throw new Error("line "+line+": framework is required");
+    if(!contribText) throw new Error("line "+line+": contributors is required for "+framework);
+    if(!sourceUrl) throw new Error("line "+line+": source_url is required for "+framework);
+    let u; try{ u=new URL(sourceUrl); }catch(e){ throw new Error("line "+line+": source_url must be http(s)"); }
+    if(u.protocol!=="http:" && u.protocol!=="https:") throw new Error("line "+line+": source_url must be http(s)");
+    if(!/^(0|[1-9][0-9]*)$/.test(contribText)) throw new Error("line "+line+": contributors must be a non-negative integer, got '"+contribText+"'");
+    const contributors=parseInt(contribText,10);
+    const key=framework.toLowerCase();
+    if(key in seen) throw new Error("line "+line+": duplicate framework '"+framework+"' (first on line "+seen[key]+")");
+    seen[key]=line;
+    let status="ok", issue="";
+    if(contributors===0){ status="missing-contributors"; issue="contributors is 0"; }
+    else if(contributors<10){ status="thin-contributors"; issue="contributors < 10: "+contributors; }
+    rows.push({framework:framework, contributors:contributors, source_url:sourceUrl, status:status, issue:issue});
+  }
+  if(!rows.length) throw new Error("CSV has no data rows");
+  return rows;
+}
+function esc(s){ return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function render(){
+  const out=document.getElementById("out");
+  try{
+    const rows=parseCsv(document.getElementById("csv").value);
+    const findings=rows.filter(function(r){return r.status!=="ok";});
+    let html="<p>Rows: "+rows.length+"; Findings: "+findings.length+"</p><table><thead><tr><th>framework</th><th>contributors</th><th>status</th><th>source_url</th></tr></thead><tbody>";
+    rows.forEach(function(r){ html+="<tr><td>"+esc(r.framework)+"</td><td>"+r.contributors+"</td><td class=\""+r.status+"\">"+r.status+"</td><td>"+esc(r.source_url)+"</td></tr>"; });
+    html+="</tbody></table>";
+    if(findings.length){ html+="<h2>Findings</h2><table><thead><tr><th>framework</th><th>issue</th><th>detail</th></tr></thead><tbody>"; findings.forEach(function(r){ html+="<tr><td>"+esc(r.framework)+"</td><td>"+r.status+"</td><td>"+esc(r.issue)+"</td></tr>"; }); html+="</tbody></table>"; } else { html+="<p>Findings: None.</p>"; }
+    out.innerHTML=html;
+  }catch(e){ out.innerHTML="<p class=\"missing-contributors\">error: "+esc(e.message)+"</p>"; }
+}
+document.getElementById("run").addEventListener("click", render);
+document.getElementById("sample").addEventListener("click", function(){ document.getElementById("csv").value=SAMPLE; render(); });
+document.getElementById("file").addEventListener("change", function(ev){ const f=ev.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=function(){ document.getElementById("csv").value=String(r.result); render(); }; r.readAsText(f); });
+document.getElementById("csv").value=SAMPLE; render();
+</script>
+</body>
+</html>
