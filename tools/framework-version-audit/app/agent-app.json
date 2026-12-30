@@ -1,0 +1,9 @@
+{
+  "name": "framework-version-audit",
+  "title": "Framework Version Audit",
+  "entry": "index.html",
+  "description": "Browser app mirroring version_audit.py: validates framework,has_version,version,source_url CSV and flags missing-version and inconsistent rows.",
+  "sample": "fixtures/sample/frameworks.csv",
+  "offline": true,
+  "untested": "Not run in a live browser; logic mirrors Python tool self-test fixture (Django/Flask/Rails ok, UndocFramework undocumented not flagged, GhostFramework missing-version, InconsistentFramework inconsistent)."
+}
