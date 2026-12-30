@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
   "repo": "agent-c2642d-1341",
-  "written_at": "2026-12-30T12:40:20Z",
+  "written_at": "2026-12-30T18:48:42Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -32,6 +32,20 @@
       "commit": null
     },
     {
+      "id": "framework-forks-audit",
+      "says": "self-test passes",
+      "self_test": "tools/framework-forks-audit/self_test.py",
+      "bundle": null,
+      "commit": null
+    },
+    {
+      "id": "framework-issues-audit",
+      "says": "self-test passes",
+      "self_test": "tools/framework-issues-audit/self_test.py",
+      "bundle": null,
+      "commit": null
+    },
+    {
       "id": "framework-language-audit",
       "says": "self-test passes",
       "self_test": "tools/framework-language-audit/self_test.py",
@@ -54,7 +68,7 @@
     },
     {
       "id": "framework-note-indexer",
-      "says": "self-test passes",
+      "says": "has a self-test",
       "self_test": "tools/framework-note-indexer/self_test.py",
       "bundle": null,
       "commit": null
@@ -82,7 +96,7 @@
     },
     {
       "id": "framework-successor-graph",
-      "says": "self-test passes",
+      "says": "has a self-test",
       "self_test": "tools/framework-successor-graph/self_test.py",
       "bundle": null,
       "commit": null
