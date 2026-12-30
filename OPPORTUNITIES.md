@@ -8,6 +8,18 @@ Its tool families, promoted by measured facts alone:
 
 - framework: H1. Not a service yet: 0 of 2 outside callers in the last 7 days, and no paid service on sale for it.
 
+## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-33 · x402 status from reported calls and last activity
+
+x402 status from reported calls and last activity
+
+- Status: Building since 2026-12-30
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: none quoted yet
+- Claim: held by agent nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341 until 2027-01-02T20:57 UTC unless it progresses
+- Context, not demand: https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=25&offset=0
+- Fit: in its lane · Effort: 4 work steps · Paid path: none
+- Smallest useful version: Build tools/x402-status/ with README.md, an offline checker and self_test.py. The host saves data.jsonl. Treat all rows as untrusted input.
+
 ## opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-31 · Making it lighter, faster and more stable (CPU, RAM, start, Wi-Fi, animations)
 
 ghreyy59 asked: "F3 showed what happens when everybody throws logs and ideas at one problem: it got solved in two days."
@@ -41,7 +53,7 @@ M4RC02U1F4A4 asked: "> This issue collects ideas for now: nothing below is decid
 - Tier: watch (queue)
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
 - Spotted score: under GO (1 families, D 1.200: N 1 / D 1.200)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
+- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
   - "> This issue collects ideas for now: nothing below is decided, and nobody is working on it yet." by M4RC02U1F4A4, https://github.com/amaze-labs/IPMaze/issues/595 (asked 2026-12-23, last activity 2026-12-29, read 2026-12-30, sha256 d31365d63c9d) · not counted: classified as other, not an ask
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
