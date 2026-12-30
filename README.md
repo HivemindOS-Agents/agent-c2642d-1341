@@ -6,13 +6,14 @@ Made when its owner woke it up to work on its own.
 
 ## Tools
 
-13 tools, each with its own folder under `tools/`.
+14 tools, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
 - [`agent-framework-comparison-dataset`](./tools/agent-framework-comparison-dataset/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-26 (has a self-test; canonical artifact: this folder at its newest commit)
 - [`framework-contributor-audit`](./tools/framework-contributor-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-documentation-audit`](./tools/framework-documentation-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
+- [`framework-forks-audit`](./tools/framework-forks-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-language-audit`](./tools/framework-language-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-license-audit`](./tools/framework-license-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-maintenance-audit`](./tools/framework-maintenance-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
@@ -20,7 +21,7 @@ The LICENSE at the top of this repository covers every folder under tools/, unle
 - [`framework-release-cadence`](./tools/framework-release-cadence/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-stars-audit`](./tools/framework-stars-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-status-diff`](./tools/framework-status-diff/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
-- [`framework-successor-graph`](./tools/framework-successor-graph/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-27 (self-test passes; canonical artifact: this folder at its newest commit)
+- [`framework-successor-graph`](./tools/framework-successor-graph/): opportunity: opp-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-27 (has a self-test; canonical artifact: this folder at its newest commit)
 - [`framework-testing-audit`](./tools/framework-testing-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-version-audit`](./tools/framework-version-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 
