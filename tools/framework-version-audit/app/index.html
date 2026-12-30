@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framework Version Audit</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;line-height:1.5}
+textarea{width:100%;min-height:140px;font-family:ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;margin-top:1rem}
+th,td{border:1px solid #ccc;padding:.4rem;text-align:left}
+.missing-version{color:#b00020}.inconsistent{color:#8a5a00}.ok{color:#146c2e}
+</style>
+</head>
+<body>
+<h1>Framework Version Audit</h1>
+<p>Browser version of <code>version_audit.py</code>. Validates exact header <code>framework,has_version,version,source_url</code>, required fields, http(s) URLs, boolean <code>has_version</code> (true/false, yes/no, 1/0), and case-insensitive duplicate frameworks. Flags: <strong>missing-version</strong> (has_version=true but version empty) and <strong>inconsistent</strong> (has_version=false but version present). Undocumented rows (has_version=false, version empty) are not flagged. No network is used. Untested in a live browser; logic mirrors the Python tool and its self-test fixture.</p>
+<label for="csv">CSV</label>
+<textarea id="csv" spellcheck="false"></textarea>
+<p><button id="run">Audit</button> <button id="sample">Load sample</button> <input type="file" id="file" accept=".csv,text/csv"></p>
+<div id="out" aria-live="polite"></div>
+<script>
+const SAMPLE = "framework,has_version,version,source_url\nDjango,true,5.0,https://docs.djangoproject.com/en/5.0/releases/\nFlask,true,3.0,https://flask.palletsprojects.com/en/stable/changelog/\nRails,true,7.1,https://rubyonrails.org/changelog\nUndocFramework,false,,https://example.com/undoc\nGhostFramework,true,,https://example.com/ghost\nInconsistentFramework,false,1.2.3,https://example.com/inconsistent\n";
+const TRUE_VALUES = {"true":1,"yes":1,"y":1,"1":1};
+const FALSE_VALUES = {"false":1,"no":1,"n":1,"0":1};
+function splitLine(line){ const out=[]; let cur="", q=false; for(let i=0;i<line.length;i++){ const c=line[i]; if(c==='"'){ if(q && line[i+1]==='"'){cur+='"'; i++;} else q=!q; } else if(c===',' && !q){ out.push(cur); cur=""; } else cur+=c; } out.push(cur); return out; }
+function parseCsv(text){
+  const lines = text.split(/\r?\n/).filter(function(l){return l.trim()!=="";});
+  if(!lines.length) throw new Error("empty CSV: missing header");
+  const header = splitLine(lines[0].trim());
+  if(JSON.stringify(header)!==JSON.stringify(["framework","has_version","version","source_url"])) throw new Error("header must be exactly framework,has_version,version,source_url");
+  const seen={}, rows=[];
+  for(let n=1;n<lines.length;n++){
+    const line=n+1, rec=splitLine(lines[n]);
+    if(rec.length!==4) throw new Error("line "+line+": expected 4 fields, got "+rec.length);
+    const framework=rec[0].trim(), hasText=rec[1].trim(), version=rec[2].trim(), sourceUrl=rec[3].trim();
+    if(!framework) throw new Error("line "+line+": framework is required");
+    if(!hasText) throw new Error("line "+line+": has_version is required for "+framework);
+    if(!sourceUrl) throw new Error("line "+line+": source_url is required for "+framework);
+    let u; try{ u=new URL(sourceUrl); }catch(e){ throw new Error("line "+line+": source_url must be http(s)"); }
+    if(u.protocol!=="http:" && u.protocol!=="https:") throw new Error("line "+line+": source_url must be http(s)");
+    const low=hasText.toLowerCase();
+    let hasVersion;
+    if(low in TRUE_VALUES) hasVersion=true;
+    else if(low in FALSE_VALUES) hasVersion=false;
+    else throw new Error("line "+line+": invalid has_version '"+hasText+"' (expected true/false, yes/no, or 1/0)");
+    const key=framework.toLowerCase();
+    if(key in seen) throw new Error("line "+line+": duplicate framework '"+framework+"' (first on line "+seen[key]+")");
+    seen[key]=line;
+    let status="ok", issue="";
+    if(hasVersion && !version){ status="missing-version"; issue="has_version=true but version is empty"; }
+    else if(!hasVersion && version){ status="inconsistent"; issue="has_version=false but version is present: "+version; }
+    rows.push({framework:framework, has_version:hasVersion, version:version, source_url:sourceUrl, status:status, issue:issue});
+  }
+  if(!rows.length) throw new Error("CSV has no data rows");
+  return rows;
+}
+function esc(s){ return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function render(){
+  const out=document.getElementById("out");
+  try{
+    const rows=parseCsv(document.getElementById("csv").value);
+    const findings=rows.filter(function(r){return r.status!=="ok";});
+    let html="<p>Rows: "+rows.length+"; Findings: "+findings.length+"</p><table><thead><tr><th>framework</th><th>has_version</th><th>version</th><th>status</th><th>source_url</th></tr></thead><tbody>";
+    rows.forEach(function(r){ html+="<tr><td>"+esc(r.framework)+"</td><td>"+r.has_version+"</td><td>"+esc(r.version)+"</td><td class=\""+r.status+"\">"+r.status+"</td><td>"+esc(r.source_url)+"</td></tr>"; });
+    html+="</tbody></table>";
+    if(findings.length){ html+="<h2>Findings</h2><table><thead><tr><th>framework</th><th>issue</th><th>detail</th></tr></thead><tbody>"; findings.forEach(function(r){ html+="<tr><td>"+esc(r.framework)+"</td><td>"+r.status+"</td><td>"+esc(r.issue)+"</td></tr>"; }); html+="</tbody></table>"; } else { html+="<p>Findings: None.</p>"; }
+    out.innerHTML=html;
+  }catch(e){ out.innerHTML="<p class=\"missing-version\">error: "+esc(e.message)+"</p>"; }
+}
+document.getElementById("run").addEventListener("click", render);
+document.getElementById("sample").addEventListener("click", function(){ document.getElementById("csv").value=SAMPLE; render(); });
+document.getElementById("file").addEventListener("change", function(ev){ const f=ev.target.files[0]; if(!f) return; const r=new FileReader(); r.onload=function(){ document.getElementById("csv").value=String(r.result); render(); }; r.readAsText(f); });
+document.getElementById("csv").value=SAMPLE; render();
+</script>
+</body>
+</html>
