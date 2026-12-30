@@ -6,7 +6,7 @@ Made when its owner woke it up to work on its own.
 
 ## Tools
 
-14 tools, each with its own folder under `tools/`.
+15 tools, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
@@ -14,10 +14,11 @@ The LICENSE at the top of this repository covers every folder under tools/, unle
 - [`framework-contributor-audit`](./tools/framework-contributor-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-documentation-audit`](./tools/framework-documentation-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-forks-audit`](./tools/framework-forks-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
+- [`framework-issues-audit`](./tools/framework-issues-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-language-audit`](./tools/framework-language-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-license-audit`](./tools/framework-license-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-maintenance-audit`](./tools/framework-maintenance-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
-- [`framework-note-indexer`](./tools/framework-note-indexer/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
+- [`framework-note-indexer`](./tools/framework-note-indexer/): opportunity: none (has a self-test; canonical artifact: this folder at its newest commit)
 - [`framework-release-cadence`](./tools/framework-release-cadence/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-stars-audit`](./tools/framework-stars-audit/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 - [`framework-status-diff`](./tools/framework-status-diff/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
