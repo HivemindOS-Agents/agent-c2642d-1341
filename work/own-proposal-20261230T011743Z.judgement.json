@@ -1,0 +1,109 @@
+{
+  "step": "own-proposal-20261230T011743Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace contains only GitHub GET requests with no issue or PR creation, and the final output states the proposal was skipped because bee-scouts already had its three new issues for the day.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 210,
+      "at": "2026-12-30T01:17:44.588Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops",
+      "status": 200,
+      "error": null,
+      "ms": 329,
+      "at": "2026-12-30T01:17:53.992Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops/readme",
+      "status": 200,
+      "error": null,
+      "ms": 234,
+      "at": "2026-12-30T01:17:54.992Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops/contents/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 124,
+      "at": "2026-12-30T01:17:55.992Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops/contents/.github/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 148,
+      "at": "2026-12-30T01:17:56.992Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops/contents/docs/CONTRIBUTING.md",
+      "status": 404,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "ms": 153,
+      "at": "2026-12-30T01:17:57.992Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/mfittko/dev-loops/issues",
+      "status": 200,
+      "error": null,
+      "ms": 714,
+      "at": "2026-12-30T01:17:58.992Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/search/issues",
+      "status": 200,
+      "error": null,
+      "ms": 286,
+      "at": "2026-12-30T01:17:59.992Z"
+    }
+  ],
+  "at": "2026-12-30T01:18:11.164Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341:own-proposal-20261230T011743Z:2026-12-30T01:18:11.164Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
