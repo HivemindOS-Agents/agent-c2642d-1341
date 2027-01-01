@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
-  "at": "2026-12-31T00:00:26.632Z",
+  "at": "2027-01-01T00:07:57.706Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -63,59 +63,11 @@
       "name": "unknown_cost_as_zero",
       "severity": "report",
       "subject": "ARTIFACTS.md",
-      "detail": "3 lines say $0.00 for a cost that was not priced.",
+      "detail": "4 lines say $0.00 for a cost that was not priced.",
       "evidence": [
         "https://github.com/HivemindOS-Agents/agent-c2642d-1341/blob/main/ARTIFACTS.md"
       ],
       "firstSeen": "2026-12-29T00:05:40.877Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/archived-link-check/archived_link_check.py",
-      "check": "D22",
-      "name": "claimed_file_not_committed",
-      "severity": "repair",
-      "subject": "tools/archived-link-check/archived_link_check.py",
-      "detail": "A step said it built tools/archived-link-check/archived_link_check.py; it is not in the commit.",
-      "evidence": [
-        "step 2026-12-29T03:53Z"
-      ],
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-status-timeline/timeline.py",
-      "check": "D22",
-      "name": "claimed_file_not_committed",
-      "severity": "repair",
-      "subject": "tools/framework-status-timeline/timeline.py",
-      "detail": "A step said it built tools/framework-status-timeline/timeline.py; it is not in the commit.",
-      "evidence": [
-        "step 2026-12-29T08:38Z"
-      ],
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-csv-linter/csv_linter.py",
-      "check": "D22",
-      "name": "claimed_file_not_committed",
-      "severity": "repair",
-      "subject": "tools/framework-csv-linter/csv_linter.py",
-      "detail": "A step said it built tools/framework-csv-linter/csv_linter.py; it is not in the commit.",
-      "evidence": [
-        "step 2026-12-29T09:41Z"
-      ],
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-support-audit/support_audit.py",
-      "check": "D22",
-      "name": "claimed_file_not_committed",
-      "severity": "repair",
-      "subject": "tools/framework-support-audit/support_audit.py",
-      "detail": "A step said it built tools/framework-support-audit/support_audit.py; it is not in the commit.",
-      "evidence": [
-        "step 2026-12-29T17:51Z"
-      ],
-      "firstSeen": "2026-12-30T00:12:19.819Z"
     },
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D23-owner",
@@ -123,8 +75,9 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "2 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner/next chunk: add README\".",
+      "detail": "3 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run self_test\".",
       "evidence": [
+        "step 2026-12-31T06:38Z",
         "step 2026-12-30T20:26Z",
         "step 2026-12-30T18:16Z"
       ],
@@ -303,20 +256,41 @@
       "detail": "Its run passed (2026-12-29T06:00:15.000Z) and it has no proof bundle.",
       "evidence": [],
       "firstSeen": "2026-12-30T00:12:19.819Z"
+    }
+  ],
+  "notSeenAgain": [
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/archived-link-check/archived_link_check.py",
+      "check": "D22",
+      "subject": "tools/archived-link-check/archived_link_check.py",
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-status-timeline/timeline.py",
+      "check": "D22",
+      "subject": "tools/framework-status-timeline/timeline.py",
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-csv-linter/csv_linter.py",
+      "check": "D22",
+      "subject": "tools/framework-csv-linter/csv_linter.py",
+      "firstSeen": "2026-12-30T00:12:19.819Z"
+    },
+    {
+      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-support-audit/support_audit.py",
+      "check": "D22",
+      "subject": "tools/framework-support-audit/support_audit.py",
+      "firstSeen": "2026-12-30T00:12:19.819Z"
     },
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D32-tools/framework-dependency-audit/",
       "check": "D32",
-      "name": "zero_output_ceiling",
-      "severity": "repair",
       "subject": "tools/framework-dependency-audit/",
-      "detail": "1 build step stopped by the zero-output ceiling, newest 2026-12-29T16:25:06.687Z: stopped: no output: 15 model calls and $0.080 on this build step with no file written (the ceiling is 15 calls or $0.25); it moves on to its next step",
-      "evidence": [],
       "firstSeen": "2026-12-30T00:12:19.819Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "23 found",
+  "said": "18 found",
   "requests": 20,
-  "elapsedMs": 3474
+  "elapsedMs": 3397
 }
