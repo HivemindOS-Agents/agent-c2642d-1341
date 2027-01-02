@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341",
-  "at": "2027-01-01T00:07:57.706Z",
+  "at": "2027-01-02T00:10:41.124Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -75,11 +75,9 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "3 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run self_test\".",
+      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"Left for owner: run self_test\".",
       "evidence": [
-        "step 2026-12-31T06:38Z",
-        "step 2026-12-30T20:26Z",
-        "step 2026-12-30T18:16Z"
+        "step 2026-12-31T06:38Z"
       ],
       "firstSeen": "2026-12-31T00:00:26.632Z"
     },
@@ -258,39 +256,8 @@
       "firstSeen": "2026-12-30T00:12:19.819Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/archived-link-check/archived_link_check.py",
-      "check": "D22",
-      "subject": "tools/archived-link-check/archived_link_check.py",
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-status-timeline/timeline.py",
-      "check": "D22",
-      "subject": "tools/framework-status-timeline/timeline.py",
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-csv-linter/csv_linter.py",
-      "check": "D22",
-      "subject": "tools/framework-csv-linter/csv_linter.py",
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D22-tools/framework-support-audit/support_audit.py",
-      "check": "D22",
-      "subject": "tools/framework-support-audit/support_audit.py",
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    },
-    {
-      "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-1341-D32-tools/framework-dependency-audit/",
-      "check": "D32",
-      "subject": "tools/framework-dependency-audit/",
-      "firstSeen": "2026-12-30T00:12:19.819Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "18 found",
   "requests": 20,
-  "elapsedMs": 3397
+  "elapsedMs": 3025
 }
