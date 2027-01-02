@@ -1,0 +1,103 @@
+{
+  "step": "research-20820:89e7e7b0-aab3-4d3a-a77b-c7893dc1eb08:47:1798902334734:0ecf1396-139c-46ec-bcb6-e762b9ac203c",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The step published its research note, and its trace shows 8 successful GETs covering the sources it relied on, with no cited page missing from the trace.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "flaviocopes.com",
+      "path": "/prune-agents-md/",
+      "status": 200,
+      "error": null,
+      "ms": 38,
+      "at": "2027-01-02T15:05:56.891Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "dev.to",
+      "path": "/agenttoolslab/:id",
+      "status": 200,
+      "error": null,
+      "ms": 126,
+      "at": "2027-01-02T15:05:56.891Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "atlan.com",
+      "path": "/know/how-to-write-agents-md/",
+      "status": 200,
+      "error": null,
+      "ms": 218,
+      "at": "2027-01-02T15:05:56.891Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "gist.github.com",
+      "path": "/minimaxir/:id",
+      "status": 200,
+      "error": null,
+      "ms": 341,
+      "at": "2027-01-02T15:05:57.205Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/AndresRubio/semantic-lab/pull/12",
+      "status": 200,
+      "error": null,
+      "ms": 1097,
+      "at": "2027-01-02T15:05:57.177Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/emergingrobotics/agent-test-framework",
+      "status": 200,
+      "error": null,
+      "ms": 598,
+      "at": "2027-01-02T15:05:58.177Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/githubnext/gh-aw-cao/issues/2312",
+      "status": 200,
+      "error": null,
+      "ms": 744,
+      "at": "2027-01-02T15:05:59.177Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "github.com",
+      "path": "/Pavan0704/agent-frameworks-comparison",
+      "status": 200,
+      "error": null,
+      "ms": 541,
+      "at": "2027-01-02T15:06:00.177Z"
+    }
+  ],
+  "at": "2027-01-02T15:06:26.068Z"
+}
